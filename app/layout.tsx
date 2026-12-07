@@ -18,7 +18,7 @@ import { siteConfig } from "@/content/config";
 import { PrintProvider } from "@/components/print-provider";
 
 const lxgwWenKai = localFont({
-  src: "../public/fonts/LXGWWenKaiTC-Regular.ttf",
+  src: "../public/fonts/Roboto-VariableFont_wdth,wght.ttf", // LXGWWenKaiTC-Regular
   display: "swap",
   weight: "normal",
   style: "normal",
