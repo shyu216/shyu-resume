@@ -33,7 +33,7 @@ export const projects: Project[] = [
   {
     id: "shyu-resume",
     name: "ShYu Resume",
-    subtitle: "Personal Resume · Open Source Project",
+    subtitle: "Resume Template · Open Source",
     subtitleIcon: Icons.Github,
     link: "https://github.com/shyu216/shyu-resume",
     dateRange: "Aug 2024 – Present",
@@ -47,7 +47,7 @@ export const projects: Project[] = [
   {
     id: "carbon-2-garden",
     name: "Carbon 2 Garden",
-    subtitle: "Sensor Interactive App",
+    subtitle: "Mobile App",
     subtitleIcon: Icons.LayoutTemplate,
     link: "https://github.com/CRUVOD/CarbonTracker",
     dateRange: "Sep 2024 – Nov 2024",
@@ -74,7 +74,7 @@ export const projects: Project[] = [
   {
     id: "3d-object-detection",
     name: "3D Object Detection",
-    subtitle: "Point Cloud · Research",
+    subtitle: "Computer Vision · Research",
     subtitleIcon: Icons.GraduationCap,
     link: "https://github.com/shyu216/DPC",
     dateRange: "Sep 2022 – May 2023",
@@ -115,7 +115,7 @@ export const projects: Project[] = [
   {
     id: "course-algorithm-practice",
     name: "Data & Algorithm Delivery",
-    subtitle: "Course Project Collection",
+    subtitle: "Course Projects",
     subtitleIcon: Icons.Code,
     link: "https://shyu216.github.io/knownoevil/study/",
     dateRange: "Sep 2021 – May 2024",
